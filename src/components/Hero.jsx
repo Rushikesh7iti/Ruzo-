@@ -1,8 +1,8 @@
 import React from 'react';
-import { ArrowRight, ShieldCheck, Zap, Sparkles, CheckCircle2, Phone } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Zap, Sparkles, CheckCircle2, Mail } from 'lucide-react';
 import { companyDetails } from '../data/content';
 
-export default function Hero({ onOpenContact, onOpenCall }) {
+export default function Hero({ onOpenContact }) {
   return (
     <section id="home" className="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden" style={{ background: '#2c3a46' }}>
       {/* Background ambient lighting */}
@@ -77,14 +77,14 @@ export default function Hero({ onOpenContact, onOpenCall }) {
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </a>
 
-            <button
-              onClick={onOpenCall}
-              className="w-full sm:w-auto px-7 py-4 rounded-xl font-semibold text-sm border transition-all flex items-center justify-center gap-2 cursor-pointer shadow-lg"
+            <a
+              href={companyDetails.contactMailLink}
+              className="w-full sm:w-auto px-7 py-4 rounded-xl font-semibold text-sm border transition-all flex items-center justify-center gap-2 cursor-pointer shadow-lg hover:opacity-90"
               style={{ background: 'rgba(136,189,242,0.10)', color: '#88BDF2', borderColor: 'rgba(136,189,242,0.30)' }}
             >
-              <Phone className="w-4 h-4" />
-              <span>Call {companyDetails.phone}</span>
-            </button>
+              <Mail className="w-4 h-4" />
+              <span>{companyDetails.contactEmail}</span>
+            </a>
           </div>
 
           {/* Core Pillars */}

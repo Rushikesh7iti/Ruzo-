@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Phone, X, Copy, Check, Sparkles } from 'lucide-react';
+import { Mail, X, Copy, Check, Sparkles } from 'lucide-react';
 import { companyDetails } from '../data/content';
 
 export default function CallModal({ isOpen, onClose }) {
@@ -8,7 +8,7 @@ export default function CallModal({ isOpen, onClose }) {
   if (!isOpen) return null;
 
   const handleCopy = () => {
-    navigator.clipboard.writeText(companyDetails.phone);
+    navigator.clipboard.writeText(companyDetails.contactEmail);
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -25,9 +25,9 @@ export default function CallModal({ isOpen, onClose }) {
           <X className="w-5 h-5" />
         </button>
 
-        {/* Phone Icon */}
+        {/* Email Icon */}
         <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-emerald-500/20 to-teal-400/20 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mx-auto mb-5 shadow-lg shadow-emerald-500/10">
-          <Phone className="w-8 h-8 animate-bounce" />
+          <Mail className="w-8 h-8 animate-bounce" />
         </div>
 
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-800/80 border border-white/10 text-[11px] font-semibold text-ruzo-cyan mb-3">
@@ -43,24 +43,24 @@ export default function CallModal({ isOpen, onClose }) {
           Reach out directly to our senior consultants. We are ready to assist your business across all technology goals.
         </p>
 
-        {/* Highlighted Phone Box */}
+        {/* Highlighted Email Box */}
         <div className="p-4 rounded-xl bg-dark-850 border border-emerald-500/30 mb-6">
           <span className="text-[11px] uppercase tracking-widest text-slate-400 font-semibold block mb-1">
-            Official Contact Number
+            Official Contact Email
           </span>
-          <div className="text-2xl sm:text-3xl font-extrabold text-white tracking-wider font-mono text-emerald-400">
-            {companyDetails.phone}
+          <div className="text-lg sm:text-xl font-extrabold text-white tracking-wide font-mono text-emerald-400 break-all">
+            {companyDetails.contactEmail}
           </div>
         </div>
 
-        {/* Actions: Direct Dial & Copy */}
+        {/* Actions: Direct Email & Copy */}
         <div className="space-y-3">
           <a
-            href={companyDetails.telLink}
+            href={companyDetails.contactMailLink}
             className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-emerald-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 font-extrabold text-sm shadow-lg shadow-emerald-500/20 transition-all flex items-center justify-center gap-2"
           >
-            <Phone className="w-4 h-4 fill-current" />
-            <span>Call {companyDetails.phone}</span>
+            <Mail className="w-4 h-4" />
+            <span>Email {companyDetails.contactEmail}</span>
           </a>
 
           <button
@@ -70,12 +70,12 @@ export default function CallModal({ isOpen, onClose }) {
             {copied ? (
               <>
                 <Check className="w-4 h-4 text-emerald-400" />
-                <span className="text-emerald-400">Number Copied to Clipboard!</span>
+                <span className="text-emerald-400">Email Copied to Clipboard!</span>
               </>
             ) : (
               <>
                 <Copy className="w-4 h-4 text-slate-400" />
-                <span>Copy Phone Number</span>
+                <span>Copy Email Address</span>
               </>
             )}
           </button>

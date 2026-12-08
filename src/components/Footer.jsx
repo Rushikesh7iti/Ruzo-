@@ -1,7 +1,6 @@
 import React from 'react';
 import { 
-  ArrowRight, Mail, Phone, 
-  MapPin, MessageSquareCode, ExternalLink 
+  Mail, ExternalLink 
 } from 'lucide-react';
 import { companyDetails, servicesData } from '../data/content';
 
@@ -9,7 +8,7 @@ export default function Footer() {
   return (
     <footer id="footer" className="border-t text-sm" style={{ background: '#2c3a46', borderColor: 'rgba(136,189,242,0.15)', color: '#6A89A7' }}>
       
-      {/* Top Email/Phone Bar */}
+      {/* Top Email Bar */}
       <div className="border-b py-4" style={{ background: 'rgba(44,58,70,0.80)', borderColor: 'rgba(136,189,242,0.10)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
@@ -28,12 +27,12 @@ export default function Footer() {
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-lg flex items-center justify-center"
               style={{ background: 'rgba(189,221,252,0.10)', color: '#BDDDFC' }}>
-              <MessageSquareCode className="w-5 h-5" />
+              <Mail className="w-5 h-5" />
             </div>
             <div>
-              <span className="text-xs font-semibold text-white">WhatsApp &amp; Phone: </span>
-              <a href={companyDetails.whatsappUrl} target="_blank" rel="noreferrer" className="text-xs sm:text-sm hover:underline" style={{ color: '#BDDDFC' }}>
-                {companyDetails.phone}
+              <span className="text-xs font-semibold text-white">Contact Email: </span>
+              <a href={companyDetails.contactMailLink} className="text-xs sm:text-sm hover:underline" style={{ color: '#BDDDFC' }}>
+                {companyDetails.contactEmail}
               </a>
             </div>
           </div>
@@ -73,11 +72,11 @@ export default function Footer() {
 
             {/* Social Icons */}
             <div className="flex items-center gap-3">
-              <a href={companyDetails.whatsappUrl} target="_blank" rel="noreferrer"
+              <a href={companyDetails.contactMailLink}
                 className="w-8 h-8 rounded-lg border flex items-center justify-center transition-transform hover:scale-110"
                 style={{ background: 'rgba(189,221,252,0.08)', color: '#BDDDFC', borderColor: 'rgba(189,221,252,0.20)' }}
-                aria-label="WhatsApp">
-                <MessageSquareCode className="w-4 h-4" />
+                aria-label="Direct Email">
+                <Mail className="w-4 h-4" />
               </a>
               <a href="https://www.linkedin.com" target="_blank" rel="noreferrer"
                 className="w-8 h-8 rounded-lg border flex items-center justify-center transition-transform hover:scale-110"
@@ -121,7 +120,7 @@ export default function Footer() {
                 );
               })}
               <li>
-                <a href={companyDetails.whatsappUrl} target="_blank" rel="noreferrer"
+                <a href={companyDetails.contactMailLink}
                   className="hover:underline transition-colors flex items-center gap-1" style={{ color: '#88BDF2' }}>
                   <span>Contact Us</span>
                   <ExternalLink className="w-3 h-3" />

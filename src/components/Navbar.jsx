@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowRight, Phone, Sparkles } from 'lucide-react';
+import { Menu, X, ArrowRight, Mail, Sparkles } from 'lucide-react';
 import { companyDetails } from '../data/content';
 
-export default function Navbar({ onOpenContact, onOpenCall }) {
+export default function Navbar({ onOpenContact }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -71,15 +71,15 @@ export default function Navbar({ onOpenContact, onOpenCall }) {
 
           {/* Action CTAs */}
           <div className="hidden lg:flex items-center gap-3">
-            <button
-              onClick={onOpenCall}
+            <a
+              href={companyDetails.contactMailLink}
               className="flex items-center gap-2 text-xs font-semibold border px-4 py-2 rounded-lg transition-colors cursor-pointer"
               style={{ color: '#88BDF2', background: 'rgba(136,189,242,0.10)', borderColor: 'rgba(136,189,242,0.30)' }}
-              title="Click to view contact number"
+              title={`Email ${companyDetails.contactEmail}`}
             >
-              <Phone className="w-3.5 h-3.5" />
-              <span>Contact us: Call {companyDetails.phone}</span>
-            </button>
+              <Mail className="w-3.5 h-3.5" />
+              <span>Contact us: {companyDetails.contactEmail}</span>
+            </a>
 
             <button
               onClick={() => onOpenContact('navbar')}
@@ -99,14 +99,15 @@ export default function Navbar({ onOpenContact, onOpenCall }) {
 
           {/* Mobile Hamburger */}
           <div className="flex items-center gap-2 lg:hidden">
-            <button
-              onClick={onOpenCall}
+            <a
+              href={companyDetails.contactMailLink}
               className="p-2 rounded-lg border"
               style={{ color: '#88BDF2', background: 'rgba(136,189,242,0.10)', borderColor: 'rgba(136,189,242,0.25)' }}
-              title="Call Us"
+              title={`Email ${companyDetails.contactEmail}`}
+              aria-label={`Email ${companyDetails.contactEmail}`}
             >
-              <Phone className="w-5 h-5" />
-            </button>
+              <Mail className="w-5 h-5" />
+            </a>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 rounded-lg border"
@@ -137,17 +138,15 @@ export default function Navbar({ onOpenContact, onOpenCall }) {
             ))}
 
             <div className="pt-4 mt-2 border-t flex flex-col gap-3" style={{ borderColor: 'rgba(136,189,242,0.15)' }}>
-              <button
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  onOpenCall();
-                }}
+              <a
+                href={companyDetails.contactMailLink}
+                onClick={() => setMobileMenuOpen(false)}
                 className="w-full py-3 px-4 rounded-xl text-white font-semibold text-center flex items-center justify-center gap-2 transition-colors shadow-lg"
                 style={{ background: '#6A89A7' }}
               >
-                <Phone className="w-4 h-4" />
-                <span>Call {companyDetails.phone}</span>
-              </button>
+                <Mail className="w-4 h-4" />
+                <span>{companyDetails.contactEmail}</span>
+              </a>
               <button
                 onClick={() => {
                   setMobileMenuOpen(false);

@@ -17,9 +17,8 @@ export const companyDetails = {
   mission: "To achieve business needs by providing technology solutions and exceed customer expectations by consistently improving the process and quality of the deliverables, while retaining talent and reducing overall costs.",
   email: "hr@ruzo.tech",
   inquiryEmail: "contact@ruzo.tech",
-  phone: "9980474329",
-  phoneDisplay: "Call 9980474329",
-  telLink: "tel:9980474329",
+  contactEmail: "hr@ruzoenterprises.com",
+  contactMailLink: "mailto:hr@ruzoenterprises.com",
   stats: [
     { value: "10+ Years", label: "Industry Experience", subtext: "Established successful track record" },
     { value: "8 Verticals", label: "Core Industries Served", subtext: "Banking, Telecom, Oil & Gas, Supply Chain & more" },

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Send, CheckCircle2, MessageSquareCode, Sparkles } from 'lucide-react';
+import { X, Send, CheckCircle2, Mail, Sparkles } from 'lucide-react';
 import { companyDetails, servicesData } from '../data/content';
 import confetti from 'canvas-confetti';
 
@@ -157,13 +157,11 @@ export default function ContactModal({ isOpen, onClose, initialData }) {
               <div className="pt-3 border-t border-white/5 flex items-center justify-between text-xs text-slate-400">
                 <span>Direct Contact:</span>
                 <a
-                  href={companyDetails.whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={companyDetails.contactMailLink}
                   className="text-emerald-400 hover:text-emerald-300 font-semibold flex items-center gap-1"
                 >
-                  <MessageSquareCode className="w-3.5 h-3.5" />
-                  <span>Chat on WhatsApp</span>
+                  <Mail className="w-3.5 h-3.5" />
+                  <span>{companyDetails.contactEmail}</span>
                 </a>
               </div>
             </form>

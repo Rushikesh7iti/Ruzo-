@@ -57,7 +57,7 @@ export default function App() {
         {/* 5. Executive Endorsements & Certifications */}
         <Testimonials />
 
-        {/* 6. Contact Us Hub with WhatsApp Direct Connect */}
+        {/* 6. Contact Us Hub with Direct Email Connect */}
         <ContactSection prefilledService={contactSectionService} />
       </main>
 

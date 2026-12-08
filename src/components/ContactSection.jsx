@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, Send, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Mail, Send, Sparkles, CheckCircle2 } from 'lucide-react';
 import { companyDetails, servicesData } from '../data/content';
 import confetti from 'canvas-confetti';
 
@@ -73,22 +73,22 @@ export default function ContactSection({ prefilledService }) {
             {/* Contact Options */}
             <div className="space-y-4 mb-8">
               <a
-                href={companyDetails.telLink}
+                href={companyDetails.contactMailLink}
                 className="p-4 rounded-xl border transition-all flex items-center gap-4 group hover:-translate-y-0.5"
                 style={{ background: 'rgba(136,189,242,0.08)', borderColor: 'rgba(136,189,242,0.25)' }}
               >
                 <div className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform"
                   style={{ background: 'rgba(136,189,242,0.15)', color: '#88BDF2' }}>
-                  <Phone className="w-6 h-6" />
+                  <Mail className="w-6 h-6" />
                 </div>
                 <div>
                   <div className="text-xs font-bold uppercase tracking-wider" style={{ color: '#88BDF2' }}>
-                    Direct Phone Support
+                    Direct Email Support
                   </div>
                   <div className="text-base font-extrabold text-white">
-                    Call {companyDetails.phone}
+                    {companyDetails.contactEmail}
                   </div>
-                  <div className="text-[11px]" style={{ color: '#6A89A7' }}>Click to dial directly</div>
+                  <div className="text-[11px]" style={{ color: '#6A89A7' }}>Click to email directly</div>
                 </div>
               </a>
 
