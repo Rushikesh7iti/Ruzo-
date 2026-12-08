@@ -36,7 +36,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-dark-950 text-slate-100 flex flex-col selection:bg-ruzo-cyan/30 selection:text-white">
+    <div className="min-h-screen bg-[#14213D] text-[#F4EDE0] flex flex-col selection:bg-[#FF6B5B]/30 selection:text-white">
       {/* Sticky Glass Navbar with "To Connect" branding */}
       <Navbar onOpenContact={() => handleOpenContact('navbar')} />
 

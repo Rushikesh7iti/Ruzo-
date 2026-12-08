@@ -25,20 +25,20 @@ export default function ContactSection({ prefilledService }) {
       particleCount: 60,
       spread: 70,
       origin: { y: 0.7 },
-      colors: ['#88BDF2', '#BDDDFC', '#6A89A7']
+      colors: ['#FF6B5B', '#F4EDE0', '#14213D']
     });
     setIsSubmitted(true);
   };
 
   const inputStyle = {
-    background: 'rgba(44,58,70,0.80)',
-    border: '1px solid rgba(136,189,242,0.18)',
-    color: '#fff',
+    background: '#F4EDE0',
+    border: '1px solid rgba(20, 33, 61, 0.18)',
+    color: '#14213D',
   };
 
   return (
-    <section id="contact" className="py-24 relative border-t" style={{ background: '#384959', borderColor: 'rgba(136,189,242,0.12)' }}>
-      <div className="ambient-glow w-[500px] h-[500px] top-10 right-1/4" style={{ background: 'rgba(136,189,242,0.12)' }}></div>
+    <section id="contact" className="py-24 relative border-t" style={{ background: '#F4EDE0', borderColor: 'rgba(20, 33, 61, 0.10)' }}>
+      <div className="ambient-glow w-[500px] h-[500px] top-10 right-1/4" style={{ background: 'rgba(255, 107, 91, 0.10)' }}></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -46,26 +46,28 @@ export default function ContactSection({ prefilledService }) {
           
           {/* Left Column */}
           <div className="lg:col-span-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-semibold mb-4"
-              style={{ background: 'rgba(56,73,89,0.80)', borderColor: 'rgba(136,189,242,0.20)', color: '#88BDF2' }}>
-              <Sparkles className="w-3.5 h-3.5" />
+            <div
+              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border text-[11px] uppercase tracking-[0.18em] font-semibold mb-4"
+              style={{ background: 'rgba(20, 33, 61, 0.06)', borderColor: 'rgba(20, 33, 61, 0.16)', color: '#14213D' }}
+            >
+              <Sparkles className="w-3.5 h-3.5" style={{ color: '#FF6B5B' }} />
               <span>CONTACT US</span>
             </div>
 
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-              Connect with <span className="text-gradient-brand">{companyDetails.name}</span>
+            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4" style={{ color: '#14213D' }}>
+              Connect with <span className="text-gradient-coral">{companyDetails.name}</span>
             </h2>
 
-            <p className="text-sm sm:text-base leading-relaxed mb-6" style={{ color: '#BDDDFC' }}>
+            <p className="text-sm sm:text-base leading-relaxed mb-6" style={{ color: 'rgba(20, 33, 61, 0.78)' }}>
               Our team of experienced consultants is assisting clients across all industries to successfully achieve technology goals. Reach out today for specialized consulting or immediate project support.
             </p>
 
-            {/* Ethos Reminder */}
-            <div className="p-4 rounded-xl border mb-8" style={{ background: 'rgba(56,73,89,0.60)', borderColor: 'rgba(136,189,242,0.25)' }}>
-              <div className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color: '#88BDF2' }}>
+            {/* Ethos Reminder — Navy anchor card */}
+            <div className="p-5 rounded-2xl border mb-6 shadow-md" style={{ background: '#14213D', borderColor: 'rgba(20, 33, 61, 0.25)' }}>
+              <div className="text-xs font-bold uppercase tracking-[0.18em] mb-1" style={{ color: '#FF6B5B' }}>
                 {companyDetails.ethosHeading}
               </div>
-              <div className="text-base font-bold text-white">
+              <div className="text-lg font-bold" style={{ color: '#F4EDE0' }}>
                 "{companyDetails.ethos}"
               </div>
             </div>
@@ -74,43 +76,49 @@ export default function ContactSection({ prefilledService }) {
             <div className="space-y-4 mb-8">
               <a
                 href={companyDetails.contactMailLink}
-                className="p-4 rounded-xl border transition-all flex items-center gap-4 group hover:-translate-y-0.5"
-                style={{ background: 'rgba(136,189,242,0.08)', borderColor: 'rgba(136,189,242,0.25)' }}
+                className="p-4 rounded-2xl border transition-all flex items-center gap-4 group hover:-translate-y-0.5 shadow-sm"
+                style={{ background: '#FAF6EE', borderColor: 'rgba(20, 33, 61, 0.14)' }}
               >
-                <div className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform"
-                  style={{ background: 'rgba(136,189,242,0.15)', color: '#88BDF2' }}>
+                <div
+                  className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform"
+                  style={{ background: '#14213D', color: '#FF6B5B' }}
+                >
                   <Mail className="w-6 h-6" />
                 </div>
                 <div>
-                  <div className="text-xs font-bold uppercase tracking-wider" style={{ color: '#88BDF2' }}>
+                  <div className="text-xs font-bold uppercase tracking-wider" style={{ color: '#E04F40' }}>
                     Direct Email Support
                   </div>
-                  <div className="text-base font-extrabold text-white">
+                  <div className="text-base font-extrabold" style={{ color: '#14213D' }}>
                     {companyDetails.contactEmail}
                   </div>
-                  <div className="text-[11px]" style={{ color: '#6A89A7' }}>Click to email directly</div>
+                  <div className="text-[11px]" style={{ color: 'rgba(20, 33, 61, 0.62)' }}>Click to email directly</div>
                 </div>
               </a>
             </div>
           </div>
 
           {/* Right Column: Form */}
-          <div className="lg:col-span-7 rounded-2xl border p-6 sm:p-10 shadow-2xl"
-            style={{ background: 'rgba(44,58,70,0.90)', borderColor: 'rgba(136,189,242,0.20)' }}>
+          <div
+            className="lg:col-span-7 rounded-2xl border p-6 sm:p-10 shadow-glow-navy"
+            style={{ background: '#FAF6EE', borderColor: 'rgba(20, 33, 61, 0.12)' }}
+          >
             {isSubmitted ? (
               <div className="py-12 text-center">
-                <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
-                  style={{ background: 'rgba(136,189,242,0.15)', color: '#88BDF2' }}>
+                <div
+                  className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+                  style={{ background: 'rgba(255, 107, 91, 0.14)', color: '#FF6B5B' }}
+                >
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-2">Message Sent Successfully!</h3>
-                <p className="text-sm max-w-md mx-auto mb-6" style={{ color: '#BDDDFC' }}>
-                  Thank you, <span className="text-white font-semibold">{formData.name}</span>. Our IT consulting team will get in touch with you shortly.
+                <h3 className="text-2xl font-bold mb-2" style={{ color: '#14213D' }}>Message Sent Successfully!</h3>
+                <p className="text-sm max-w-md mx-auto mb-6" style={{ color: 'rgba(20, 33, 61, 0.78)' }}>
+                  Thank you, <span className="font-semibold" style={{ color: '#14213D' }}>{formData.name}</span>. Our IT consulting team will get in touch with you shortly.
                 </p>
                 <button
                   onClick={() => setIsSubmitted(false)}
-                  className="px-6 py-2.5 rounded-xl text-xs font-semibold text-white transition-colors"
-                  style={{ background: 'rgba(136,189,242,0.15)', border: '1px solid rgba(136,189,242,0.25)' }}
+                  className="px-6 py-2.5 rounded-xl text-xs font-semibold transition-colors"
+                  style={{ background: '#14213D', color: '#F4EDE0' }}
                 >
                   Send Another Inquiry
                 </button>
@@ -119,26 +127,26 @@ export default function ContactSection({ prefilledService }) {
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#BDDDFC' }}>
+                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#14213D' }}>
                       Your Name *
                     </label>
                     <input
                       type="text" required placeholder="e.g. John Doe"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-colors placeholder-slate-500"
+                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#FF6B5B]/40 transition-all placeholder-[#14213D]/40"
                       style={inputStyle}
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#BDDDFC' }}>
+                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#14213D' }}>
                       Email Address *
                     </label>
                     <input
                       type="email" required placeholder="name@company.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-colors placeholder-slate-500"
+                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#FF6B5B]/40 transition-all placeholder-[#14213D]/40"
                       style={inputStyle}
                     />
                   </div>
@@ -146,25 +154,25 @@ export default function ContactSection({ prefilledService }) {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#BDDDFC' }}>
+                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#14213D' }}>
                       Company Name
                     </label>
                     <input
                       type="text" placeholder="Your Company / Business"
                       value={formData.company}
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-colors placeholder-slate-500"
+                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#FF6B5B]/40 transition-all placeholder-[#14213D]/40"
                       style={inputStyle}
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#BDDDFC' }}>
+                    <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#14213D' }}>
                       Interested Service
                     </label>
                     <select
                       value={formData.service}
                       onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-colors"
+                      className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#FF6B5B]/40 transition-all"
                       style={inputStyle}
                     >
                       {servicesData.map((s) => (
@@ -176,7 +184,7 @@ export default function ContactSection({ prefilledService }) {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#BDDDFC' }}>
+                  <label className="block text-xs font-semibold uppercase tracking-wider mb-1.5" style={{ color: '#14213D' }}>
                     How Can We Assist Your Business?
                   </label>
                   <textarea
@@ -184,15 +192,15 @@ export default function ContactSection({ prefilledService }) {
                     placeholder="Tell us about your technology requirements, project scope, or staffing needs..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-colors placeholder-slate-500"
+                    className="w-full px-4 py-3 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#FF6B5B]/40 transition-all placeholder-[#14213D]/40"
                     style={inputStyle}
                   ></textarea>
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-4 px-6 rounded-xl text-white font-bold text-sm shadow-glow-sky transition-all duration-300 flex items-center justify-center gap-2 group hover:opacity-90"
-                  style={{ background: 'linear-gradient(135deg, #88BDF2, #6A89A7)' }}
+                  className="w-full py-4 px-6 rounded-xl text-white font-bold text-sm shadow-glow-coral transition-all duration-300 flex items-center justify-center gap-2 group hover:opacity-95 hover:-translate-y-0.5"
+                  style={{ background: 'linear-gradient(135deg, #FF6B5B, #E85A4A)' }}
                 >
                   <Send className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                   <span>Submit Inquiry</span>
