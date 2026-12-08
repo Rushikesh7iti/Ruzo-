@@ -91,25 +91,6 @@ export default function ContactSection({ prefilledService }) {
                   <div className="text-[11px]" style={{ color: '#6A89A7' }}>Click to email directly</div>
                 </div>
               </a>
-
-              <div className="p-4 rounded-xl border flex items-center gap-4"
-                style={{ background: 'rgba(56,73,89,0.60)', borderColor: 'rgba(136,189,242,0.12)' }}>
-                <div className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0"
-                  style={{ background: 'rgba(189,221,252,0.10)', color: '#BDDDFC' }}>
-                  <Mail className="w-6 h-6" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold uppercase tracking-wider" style={{ color: '#6A89A7' }}>
-                    Email Inquiry
-                  </div>
-                  <a
-                    href={`mailto:${companyDetails.email}`}
-                    className="text-sm font-semibold text-white hover:underline transition-colors"
-                  >
-                    {companyDetails.email}
-                  </a>
-                </div>
-              </div>
             </div>
           </div>
 

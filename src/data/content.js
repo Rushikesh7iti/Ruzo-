@@ -15,8 +15,6 @@ export const companyDetails = {
   ],
   vision: "To be recognized as a dependable and Customer-focused Global IT Organization delivering innovative technology and business solutions.",
   mission: "To achieve business needs by providing technology solutions and exceed customer expectations by consistently improving the process and quality of the deliverables, while retaining talent and reducing overall costs.",
-  email: "hr@ruzo.tech",
-  inquiryEmail: "contact@ruzo.tech",
   contactEmail: "hr@ruzoenterprises.com",
   contactMailLink: "mailto:hr@ruzoenterprises.com",
   stats: [
