@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ShieldCheck, Zap, Sparkles, CheckCircle2, Mail } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Zap, Sparkles, CheckCircle2 } from 'lucide-react';
 import { companyDetails } from '../data/content';
 
 export default function Hero({ onOpenContact }) {
@@ -67,7 +67,7 @@ export default function Hero({ onOpenContact }) {
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-wrap items-center justify-center gap-4 w-full sm:w-auto">
+          <div className="flex items-center justify-center w-full">
             <a
               href="#services"
               className="w-full sm:w-auto px-8 py-4 rounded-xl text-white font-semibold text-sm shadow-glow-sky transition-all duration-300 flex items-center justify-center gap-2 group hover:opacity-90"
@@ -75,15 +75,6 @@ export default function Hero({ onOpenContact }) {
             >
               <span>Our Services &amp; Solutions</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </a>
-
-            <a
-              href={companyDetails.contactMailLink}
-              className="w-full sm:w-auto px-7 py-4 rounded-xl font-semibold text-sm border transition-all flex items-center justify-center gap-2 cursor-pointer shadow-lg hover:opacity-90"
-              style={{ background: 'rgba(136,189,242,0.10)', color: '#88BDF2', borderColor: 'rgba(136,189,242,0.30)' }}
-            >
-              <Mail className="w-4 h-4" />
-              <span>{companyDetails.contactEmail}</span>
             </a>
           </div>
 
@@ -106,7 +97,7 @@ export default function Hero({ onOpenContact }) {
         </div>
 
         {/* Stats Strip */}
-        <div className="mt-16 pt-10 border-t grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8" style={{ borderColor: 'rgba(136,189,242,0.15)' }}>
+        <div className="mt-16 pt-10 border-t grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8" style={{ borderColor: 'rgba(136,189,242,0.15)' }}>
           {companyDetails.stats.map((stat, idx) => (
             <div
               key={idx}

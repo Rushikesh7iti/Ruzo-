@@ -46,18 +46,9 @@ export default function Testimonials() {
               </div>
 
               {/* Author */}
-              <div className="flex items-center gap-3 pt-6 border-t" style={{ borderColor: 'rgba(136,189,242,0.12)' }}>
-                <img
-                  src={t.avatar}
-                  alt={t.author}
-                  className="w-12 h-12 rounded-full object-cover border-2"
-                  style={{ borderColor: 'rgba(136,189,242,0.40)' }}
-                />
-                <div>
-                  <div className="text-sm font-bold text-white">{t.author}</div>
-                  <div className="text-xs font-medium" style={{ color: '#88BDF2' }}>{t.role}</div>
-                  <div className="text-[11px]" style={{ color: '#6A89A7' }}>{t.company}</div>
-                </div>
+              <div className="pt-5 border-t" style={{ borderColor: 'rgba(136,189,242,0.12)' }}>
+                <div className="text-sm font-bold text-white">{t.author}</div>
+                <div className="text-xs font-medium mt-0.5" style={{ color: '#88BDF2' }}>{t.role}</div>
               </div>
             </div>
           ))}

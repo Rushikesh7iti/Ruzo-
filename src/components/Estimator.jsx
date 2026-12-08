@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Calculator, ArrowRight, ShieldCheck, CheckCircle2, Clock, Users2, Sparkles } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { companyDetails } from '../data/content';
 
 const projectTypes = [
   { id: 'recruitment-staffing', name: 'Recruitment & Staff Augmentation', baseWeeks: 1, team: 'Dedicated IT Consultants & Technical Recruiters', icon: '👥' },
@@ -183,7 +184,7 @@ export default function Estimator({ onBookBlueprint }) {
                   <span>Ethos Promise</span>
                 </div>
                 <div className="text-sm font-bold text-white leading-snug">
-                  We Will Not Disappoint!
+                  {companyDetails.ethos}
                 </div>
                 <div className="text-[10px] text-ruzo-cyan mt-1 font-mono">Client Satisfaction KPI</div>
               </div>

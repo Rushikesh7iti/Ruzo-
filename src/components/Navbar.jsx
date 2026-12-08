@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowRight, Mail, Sparkles } from 'lucide-react';
+import { Menu, X, ArrowRight, Sparkles } from 'lucide-react';
 import { companyDetails } from '../data/content';
 
 export default function Navbar({ onOpenContact }) {
@@ -34,25 +34,27 @@ export default function Navbar({ onOpenContact }) {
         <div className="flex items-center justify-between">
           
           {/* Logo */}
-          <a href="#home" className="flex items-center gap-3 group focus:outline-none">
-            <div
-              className="relative w-10 h-10 rounded-xl flex items-center justify-center p-[2px] shadow-glow-sky group-hover:scale-105 transition-transform duration-300"
-              style={{ background: 'linear-gradient(135deg, #88BDF2, #6A89A7, #384959)' }}
-            >
-              <div className="w-full h-full rounded-[10px] flex items-center justify-center" style={{ background: '#2c3a46' }}>
-                <span className="font-extrabold text-xl" style={{ color: '#88BDF2' }}>
-                  R
-                </span>
+          <div className="lg:flex-1 flex items-center">
+            <a href="#home" className="flex items-center gap-3 group focus:outline-none">
+              <div
+                className="relative w-10 h-10 rounded-xl flex items-center justify-center p-[2px] shadow-glow-sky group-hover:scale-105 transition-transform duration-300"
+                style={{ background: 'linear-gradient(135deg, #88BDF2, #6A89A7, #384959)' }}
+              >
+                <div className="w-full h-full rounded-[10px] flex items-center justify-center" style={{ background: '#2c3a46' }}>
+                  <span className="font-extrabold text-xl" style={{ color: '#88BDF2' }}>
+                    R
+                  </span>
+                </div>
               </div>
-            </div>
-            <div className="flex flex-col">
-              <div className="flex items-center gap-2">
-                <span className="text-2xl font-bold tracking-tight text-white">
-                  {companyDetails.name}
-                </span>
+              <div className="flex flex-col">
+                <div className="flex items-center gap-2">
+                  <span className="text-2xl font-bold tracking-tight text-white">
+                    {companyDetails.name}
+                  </span>
+                </div>
               </div>
-            </div>
-          </a>
+            </a>
+          </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-2 px-4 py-2 rounded-full border backdrop-blur-md"
@@ -70,17 +72,7 @@ export default function Navbar({ onOpenContact }) {
           </nav>
 
           {/* Action CTAs */}
-          <div className="hidden lg:flex items-center gap-3">
-            <a
-              href={companyDetails.contactMailLink}
-              className="flex items-center gap-2 text-xs font-semibold border px-4 py-2 rounded-lg transition-colors cursor-pointer"
-              style={{ color: '#88BDF2', background: 'rgba(136,189,242,0.10)', borderColor: 'rgba(136,189,242,0.30)' }}
-              title={`Email ${companyDetails.contactEmail}`}
-            >
-              <Mail className="w-3.5 h-3.5" />
-              <span>Contact us: {companyDetails.contactEmail}</span>
-            </a>
-
+          <div className="hidden lg:flex lg:flex-1 items-center justify-end gap-3">
             <button
               onClick={() => onOpenContact('navbar')}
               className="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-semibold text-white rounded-lg transition-all duration-300 shadow-glow-sky hover:opacity-90"
@@ -99,15 +91,6 @@ export default function Navbar({ onOpenContact }) {
 
           {/* Mobile Hamburger */}
           <div className="flex items-center gap-2 lg:hidden">
-            <a
-              href={companyDetails.contactMailLink}
-              className="p-2 rounded-lg border"
-              style={{ color: '#88BDF2', background: 'rgba(136,189,242,0.10)', borderColor: 'rgba(136,189,242,0.25)' }}
-              title={`Email ${companyDetails.contactEmail}`}
-              aria-label={`Email ${companyDetails.contactEmail}`}
-            >
-              <Mail className="w-5 h-5" />
-            </a>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 rounded-lg border"
@@ -138,15 +121,6 @@ export default function Navbar({ onOpenContact }) {
             ))}
 
             <div className="pt-4 mt-2 border-t flex flex-col gap-3" style={{ borderColor: 'rgba(136,189,242,0.15)' }}>
-              <a
-                href={companyDetails.contactMailLink}
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full py-3 px-4 rounded-xl text-white font-semibold text-center flex items-center justify-center gap-2 transition-colors shadow-lg"
-                style={{ background: '#6A89A7' }}
-              >
-                <Mail className="w-4 h-4" />
-                <span>{companyDetails.contactEmail}</span>
-              </a>
               <button
                 onClick={() => {
                   setMobileMenuOpen(false);

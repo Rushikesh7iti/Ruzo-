@@ -1,5 +1,5 @@
 import React from 'react';
-import { Eye, Target, Compass, CheckCircle2, Award, Users, Globe2, Briefcase } from 'lucide-react';
+import { Eye, Target, Compass, CheckCircle2, Award, Globe2 } from 'lucide-react';
 import { companyDetails } from '../data/content';
 
 export default function AboutVision({ onOpenContact }) {
@@ -42,18 +42,7 @@ export default function AboutVision({ onOpenContact }) {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t" style={{ borderColor: 'rgba(136,189,242,0.12)' }}>
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0"
-                  style={{ background: 'rgba(136,189,242,0.12)', color: '#88BDF2' }}>
-                  <Briefcase className="w-5 h-5" />
-                </div>
-                <div>
-                  <div className="text-xs" style={{ color: '#6A89A7' }}>Experience</div>
-                  <div className="text-sm font-bold text-white">10+ Years</div>
-                </div>
-              </div>
-
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t" style={{ borderColor: 'rgba(136,189,242,0.12)' }}>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0"
                   style={{ background: 'rgba(189,221,252,0.10)', color: '#BDDDFC' }}>
@@ -72,7 +61,7 @@ export default function AboutVision({ onOpenContact }) {
                 </div>
                 <div>
                   <div className="text-xs" style={{ color: '#6A89A7' }}>Ethos Guarantee</div>
-                  <div className="text-sm font-bold text-white">Will Not Disappoint</div>
+                  <div className="text-sm font-bold text-white">{companyDetails.ethos}</div>
                 </div>
               </div>
             </div>

@@ -42,7 +42,7 @@ export default function App() {
 
       {/* Main Content Sections */}
       <main className="flex-grow">
-        {/* 1. Hero: Support Consultant for your Business + Ethos ("We Do Not and Will Not Disappoint!") */}
+        {/* 1. Hero: Support Consultant for your Business + Ethos ("Find.Connect.Grow") */}
         <Hero onOpenContact={() => handleOpenContact('hero')} />
 
         {/* 2. Our Services: The 8 core services from Fouratechnology */}

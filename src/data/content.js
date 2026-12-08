@@ -3,7 +3,7 @@ export const companyDetails = {
   heroHeading: "Support Consultant for your Business",
   heroDescription: "Ruzo team of experienced Consultants are assisting clients across all Industries to successfully achieve Technology Goals.",
   ethosHeading: "OUR ETHOS IS",
-  ethos: "Find. Connect. Grow.",
+  ethos: "Find.Connect.Grow",
   aboutHeading: "ABOUT COMPANY",
   aboutSubHeading: "Your Trusted Partner for",
   aboutTitle: "Innovative IT Solutions and Expert Consulting Services",
@@ -18,9 +18,8 @@ export const companyDetails = {
   contactEmail: "hr@ruzoenterprises.com",
   contactMailLink: "mailto:hr@ruzoenterprises.com",
   stats: [
-    { value: "10+ Years", label: "Industry Experience", subtext: "Established successful track record" },
     { value: "8 Verticals", label: "Core Industries Served", subtext: "Banking, Telecom, Oil & Gas, Supply Chain & more" },
-    { value: "100%", label: "Client Satisfaction Focus", subtext: "Find. Connect. Grow." },
+    { value: "100%", label: "Client Satisfaction Focus", subtext: "Find.Connect.Grow" },
     { value: "24/7", label: "End User & Infrastructure Support", subtext: "Continuous technical reliability" }
   ]
 };
@@ -298,25 +297,19 @@ export const caseStudies = [
 
 export const testimonials = [
   {
-    quote: "Ruzo's team of experienced consultants assisted us in successfully achieving our technology goals. Their commitment to 'Find. Connect. Grow.' is evident in every deliverable.",
+    quote: "Ruzo's team of experienced consultants assisted us in successfully achieving our technology goals. Their commitment to 'Find.Connect.Grow' is evident in every deliverable.",
     author: "Rajesh Sharma",
-    role: "Head of Information Technology",
-    company: "Apex Banking Services",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80"
+    role: "Head of Information Technology"
   },
   {
     quote: "Their staff augmentation and IT contract staffing services provided us with deeply skilled consultants who understood both international standards and our regional market demands.",
     author: "Priya Nair",
-    role: "VP of Enterprise Infrastructure",
-    company: "Horizon Telecom Solutions",
-    avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80"
+    role: "VP of Enterprise Infrastructure"
   },
   {
     quote: "From data centre solutions to end-user desktop support and software trainings, Ruzo has become our most dependable and preferred technology partner.",
     author: "Vikram Malhotra",
-    role: "Operations Director",
-    company: "Continental Logistics & Supply Chain",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80"
+    role: "Operations Director"
   }
 ];
 
